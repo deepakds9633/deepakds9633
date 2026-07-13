@@ -25,7 +25,7 @@
 
 ## Full Stack Developer Intern — MarkX Tech
 
-- Developed responsive full-stack web applications using the **MERN Stack**.
+- Developed responsive full-stack web applications and mobile applications using SPRING BOOT, MERN STACK, FASTAPI.
 - Built REST APIs and integrated frontend with backend services.
 - Worked with **React.js, Node.js, Express.js, MongoDB**, and Git.
 - Participated in debugging, testing, and deployment of web applications.
