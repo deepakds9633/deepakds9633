@@ -1,137 +1,205 @@
-<h1 align="center">Hi , I'm [Your Name]</h1>
+<h1 align="center">Hi 👋, I'm Deepak P</h1>
+
 <h3 align="center">
- Full Stack Web Developer | Passionate Problem Solver | Building 
-Modern Web Experiences
+💻 Full Stack Web Developer | MERN Stack Developer | B.Tech Information Technology Student
 </h3>
+
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?
-font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=
-true&width=800&lines=Full+Stack+Web+Developer;JavaScript+%7C+React+
-%7C+Node.js;Always+Learning+New+Technologies;Let's+Build+Something+A
-wesome!" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=Full+Stack+Web+Developer;MERN+Stack+Developer;React+%7C+Node.js+%7C+Spring+Boot;Always+Learning+New+Technologies;Building+Real+World+Projects!" />
 </p>
+
 ---
-## About Me
-- I'm a **Full Stack Web Developer** passionate about creating 
-responsive and user-friendly web applications.
-- I enjoy turning ideas into real-world projects.
-- Currently learning **Next.js, TypeScript, and Cloud 
-Technologies**.
-- Open to collaborating on exciting web development and open-
-source projects.
-- Always exploring modern technologies and best development 
-practices.
-- Fun Fact: **I love solving coding challenges and building 
-useful applications.**
+
+# 🚀 About Me
+
+- 🎓 B.Tech Information Technology Student at **Muthayammal Engineering College**
+- 💻 Passionate Full Stack Web Developer
+- 🌱 Currently learning **Spring Boot, Next.js, TypeScript, AWS & AI**
+- 🚀 Love building real-world web applications using MERN Stack
+- 🤝 Open to Internship & Open Source Opportunities
+- ⚡ Passionate about solving real-world problems through technology.
+
 ---
-## Connect With Me <p align="left">
-<a href="[LinkedIn URL]">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-
-the-badge&logo=linkedin"/>
+
+# 💼 Internship
+
+## Full Stack Developer Intern — MarkX Tech
+
+- Developed responsive full-stack web applications using the **MERN Stack**.
+- Built REST APIs and integrated frontend with backend services.
+- Worked with **React.js, Node.js, Express.js, MongoDB**, and Git.
+- Participated in debugging, testing, and deployment of web applications.
+- Collaborated with the development team to deliver scalable solutions.
+
+---
+
+# 🌐 Connect With Me
+
+<p align="left">
+
+<a href="https://github.com/deepakds9633">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
-<a href="[Portfolio URL]">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-
-the-badge&logo=vercel"/>
+
+<a href="mailto:deepakpalanivel.p2006@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
 </a>
-<a href="mailto:[Email Address]">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-
-badge&logo=gmail"/>
+
+<a href="https://deepak-file.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
 </a>
+
+<!-- Add your LinkedIn profile below -->
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
 </p>
+
 ---
-# Tech Stack
+
+# 💻 Tech Stack
+
 <p align="center">
-<img src="https://skillicons.dev/icons?
-i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,mysql,firebase,
-tailwind,bootstrap,git,github,vscode,figma,postman,npm,vite"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,java,spring,mongodb,mysql,firebase,tailwind,bootstrap,git,github,vscode,postman,npm,vite,figma"/>
 </p>
+
 ---
-# Featured Projects
-## Portfolio Website
-Modern personal portfolio showcasing projects, skills, and 
-experience. **Tech Stack**
-`HTML` `CSS` `JavaScript` `React`
- Live Demo: [Portfolio URL]
- Repository: [GitHub Repository]
----
-## E-Commerce Website
-A responsive online shopping platform with authentication and cart 
-functionality.
+
+# 🚀 Featured Projects
+
+## 🌾 SK Sons Cultivators Management System
+
+Enterprise management system for agricultural services, work tracking, financial reports, and customer management.
+
 **Tech Stack**
+
+`Spring Boot` `React` `MongoDB`
+
+🔗 Repository:
+https://github.com/deepakds9633/SK-SONS-Cultivaters-Management-System
+
+---
+
+## 🗳 Online Voting System
+
+Secure online campus voting platform with authentication, candidate management, and live result generation.
+
+**Tech Stack**
+
 `React` `Node.js` `Express` `MongoDB`
- Live Demo: [Project URL]
- Repository: [GitHub Repository]
+
 ---
-## Task Management App
-A productivity application to organize daily tasks with 
-authentication.
+
+## 🛒 Mini E-Commerce Website
+
+Responsive shopping application with authentication, product management, and cart functionality.
+
 **Tech Stack**
-`React` `Firebase` `Tailwind CSS`
- Live Demo: [Project URL]
- Repository: [GitHub Repository]
+
+`React` `Node.js` `Express` `MongoDB`
+
 ---
-# GitHub Stats <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?
-username=[GitHubUsername]&show_icons=true&theme=tokyonight&hide_bord
-er=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/
-top-langs/?
-username=[GitHubUsername]&layout=compact&theme=tokyonight&hide_borde
-r=true"/>
-</p>
----
-# GitHub Streak
+
+# 📊 GitHub Stats
+
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?
-user=[GitHubUsername]&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=deepakds9633&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakds9633&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
+
 ---
-# Contribution Graph
+
+# 🔥 GitHub Streak
+
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?
-username=[GitHubUsername]&theme=tokyo-night"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=deepakds9633&theme=tokyonight&hide_border=true"/>
+
 </p>
+
 ---
-# GitHub Trophies
-<p align="center"> <img src="https://github-profile-trophy.vercel.app/?
-username=[GitHubUsername]&theme=tokyonight&no-frame=true&margin-
-w=10"/>
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=deepakds9633&theme=tokyo-night"/>
+
 </p>
+
 ---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=deepakds9633&theme=tokyonight&no-frame=true&margin-w=10"/>
+
+</p>
+
+---
+
+# 📚 Certifications
+
+- Microsoft Azure Fundamentals (AZ-900)
+- IBM SkillsBuild – RAG with LangChain
+- AWS Cloud Foundations
+- Infosys Java Programming
+
+---
+
 # 🛠 Currently Working On
-- Building full-stack web applications.
-- Learning advanced React ecosystem.
-- Exploring cloud deployment and DevOps.
-- Improving responsive UI/UX design.
+
+- MERN Stack Applications
+- Spring Boot Projects
+- AI Integrated Web Applications
+- Portfolio Improvements
+
 ---
-# Currently Learning
-- TypeScript
+
+# 📖 Currently Learning
+
 - Next.js
+- TypeScript
 - Docker
 - AWS
 - System Design
-- Backend Architecture
+- DevOps
+
 ---
-# Goals for 2025
+
+# 🎯 Career Goals
+
+- Become a Professional Full Stack Developer
 - Contribute to Open Source
-- Build SaaS Applications
-- Master Full Stack Development
-- Learn Cloud Computing
-- Grow My Developer Portfolio
+- Build Scalable SaaS Applications
+- Master Cloud Computing
+- Work at a Leading Product-Based Company
+
 ---
-# Favorite Quote > "Code is like humor. When you have to explain it, it's bad." – 
-Cory House
+
+# 💬 Favorite Quote
+
+> "Code is like humor. When you have to explain it, it's bad." — Cory House
+
 ---
+
 <p align="center">
-<img src="https://komarev.com/ghpvc/?
-username=[GitHubUsername]&label=Profile+Views&color=0e75b6&style=fla
-t"/>
+
+<img src="https://komarev.com/ghpvc/?username=deepakds9633&label=Profile%20Views&color=0e75b6&style=flat"/>
+
 </p>
+
 ---
+
 <h3 align="center">
- Thanks for visiting my profile! 
+⭐ Thanks for visiting my profile!
 </h3>
+
 <p align="center">
-If you like my work, consider giving a to my repositories and 
-connecting with me.
+If you like my work, don't forget to ⭐ my repositories and connect with me.
 </p>
