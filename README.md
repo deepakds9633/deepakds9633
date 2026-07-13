@@ -126,25 +126,6 @@ Responsive shopping application with authentication, product management, and car
 
 ---
 
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=deepakds9633&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=deepakds9633&theme=tokyonight&no-frame=true&margin-w=10"/>
-
-</p>
-
----
 
 # 📚 Certifications
 
