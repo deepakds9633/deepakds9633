@@ -13,9 +13,9 @@
 # 🚀 About Me
 
 - 🎓 B.Tech Information Technology Student at **Muthayammal Engineering College**
-- 💻 Passionate Full Stack Web Developer
+- 💻 Passionate Full Stack Developer
 - 🌱 Currently learning **Spring Boot, Next.js, TypeScript, AWS & AI**
-- 🚀 Love building real-world web applications using MERN Stack
+- 🚀 Love building real-world web applications and mobile application 
 - 🤝 Open to Internship & Open Source Opportunities
 - ⚡ Passionate about solving real-world problems through technology.
 
@@ -25,12 +25,15 @@
 
 ## Full Stack Developer Intern — MarkX Tech
 
-- Developed responsive full-stack web applications and mobile applications using SPRING BOOT, MERN STACK, FASTAPI.
-- Built REST APIs and integrated frontend with backend services.
-- Worked with **React.js, Node.js, Express.js, MongoDB**, and Git.
-- Participated in debugging, testing, and deployment of web applications.
-- Collaborated with the development team to deliver scalable solutions.
+- 💼 Full Stack Developer Intern — MarkX Tech
 
+- Developed responsive full-stack web applications and mobile application backends using Spring Boot, MERN Stack, and FastAPI.
+- Designed and developed secure RESTful APIs, integrating frontend and backend services for scalable applications.
+- Built dynamic user interfaces using React.js and implemented backend services with Node.js, Express.js, Spring Boot, and FastAPI.
+- Worked extensively with MongoDB, MySQL, and PostgreSQL for database design, optimization, and CRUD operations.
+- Used Git and GitHub for version control, collaboration, and source code management.
+- Participated in debugging, testing, deployment, and performance optimization of web applications.
+- Collaborated with cross-functional development teams to deliver scalable, high-quality software solutions while following industry best practices.
 ---
 
 # 🌐 Connect With Me
@@ -152,13 +155,17 @@ Responsive shopping application with authentication, product management, and car
 
 ---
 
-# 🛠 Currently Working On
+🛠 Currently Working On
 
-- MERN Stack Applications
-- Spring Boot Projects
-- AI Integrated Web Applications
-- Portfolio Improvements
-
+- 🚀 Building scalable Spring Boot enterprise applications with REST APIs, JWT Authentication, and MySQL/PostgreSQL integration.
+- 💻 Developing modern MERN Stack applications using React.js, Node.js, Express.js, and MongoDB.
+- 🤖 Exploring AI-powered web applications using FastAPI, OpenAI APIs, and intelligent automation.
+- ☁️ Learning and implementing cloud deployment using AWS, Firebase, Render, and Netlify.
+- 📱 Building responsive and cross-platform web & mobile application backends.
+- ⚡ Improving application performance, security, and database optimization.
+- 🎨 Enhancing UI/UX with React, Tailwind CSS, and Bootstrap.
+- 🌐 Continuously improving my developer portfolio and contributing to personal projects.
+- 📚 Strengthening knowledge in System Design, Backend Architecture, and DevOps.
 ---
 
 # 📖 Currently Learning
